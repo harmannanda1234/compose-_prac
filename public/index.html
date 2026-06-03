@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>College Student Details Form</h1>
+
+        <form id="studentForm">
+            
+            <label>Full Name</label>
+            <input type="text" name="fullName" required>
+
+            <label>College Name</label>
+            <input type="text" name="collegeName"
+                value="Guru Tegh Bahadur Institute of Technology" required>
+
+            <label>Branch</label>
+            <input type="text" name="branch" placeholder="CSE" required>
+
+            <label>Year</label>
+            <select name="year" required>
+                <option value="">Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+
+            <label>Roll Number</label>
+            <input type="text" name="rollNumber" required>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" name="phone" required>
+
+            <label>Skills</label>
+            <input type="text" name="skills"
+                placeholder="HTML, CSS, JS">
+
+            <label>Career Goal</label>
+            <select name="careerGoal">
+                <option>Software Engineer</option>
+                <option>ML Engineer</option>
+                <option>DevOps Engineer</option>
+                <option>Army Officer</option>
+            </select>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
